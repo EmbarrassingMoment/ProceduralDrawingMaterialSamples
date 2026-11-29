@@ -113,7 +113,7 @@ Press Play (PIE) to see the widget (`Content/Widgets/WBP_Showcase_UI_Graphic`).
 
 ## Material Catalog
 
-The project has 178 materials, 91 material functions, and 85 material instances. The [Material Catalog](docs/MaterialCatalog.md) lists all of them, with the domain of each material and the showcase level that displays it.
+The project has 175 materials, 91 material functions, and 85 material instances. The [Material Catalog](docs/MaterialCatalog.md) lists all of them, with the domain of each material and the showcase level that displays it.
 
 | Category | Examples | Materials |
 | --- | --- | ---: |
@@ -123,7 +123,7 @@ The project has 178 materials, 91 material functions, and 85 material instances.
 | Animation & Effects | ECG, waves, tunnels, spirals, hex patterns, sci-fi rings, warp, lens flare, caustics | 40 |
 | Dissolve & Fade | rectangle, triangle and hex dissolves, dot and hex fades | 22 |
 | Transitions | burn, flip, page curl, ripple, warp, zoom blur | 13 |
-| Post Process | VHS, old TV, glitch, night vision, halftone, sumi-e, speed lines, damage vignette, screen transitions | 43 |
+| Post Process | VHS, old TV, glitch, night vision, halftone, sumi-e, speed lines, damage vignette, screen transitions | 40 |
 | UI | loading icons, gauges, radar chart, 7- and 14-segment displays, potion, outline | 21 |
 | Work in Progress | unfinished materials | 1 |
 
