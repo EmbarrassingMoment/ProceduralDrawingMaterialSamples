@@ -24,8 +24,6 @@ import showcase_builder as sb
 LEVEL_PATH = "/Game/Levels/Showcase_Transition"
 OUTLINER_FOLDER = "Showcase_Transition"
 TRANS = "/Game/Materials/Transition"
-# M_Flip_Transition の不具合を直した版。フォルダが Transition ではないので /Game/ からのパスで渡す
-FLIP_FIXED = "/Game/Materials/Transitions/FlipTransition/M_FlipTransition"
 
 # 行ごとの (グループ名, 既定フォルダ, [マテリアル名...])
 # どれも時間でループし、2 枚のテクスチャ (または色) を行き来する。元のマテリアルを既定値のまま並べる。
@@ -41,7 +39,7 @@ ROWS = [
     [
         # 燃える・めくれる・網点・四角など、形で境目が動いて切り替わるもの
         ("Wipe", TRANS, [
-            "M_Burn_Transition", "M_Flip_Transition", FLIP_FIXED, "M_Halftone_Transition_V2",
+            "M_Burn_Transition", "M_Flip_Transition", "M_FlipTransition", "M_Halftone_Transition_V2",
             "M_Page_Curl", "M_Rectangle_Transition",
         ]),
     ],
@@ -49,7 +47,7 @@ ROWS = [
         # 画像を波打たせたり、ぼかしたりしながら切り替わるもの
         ("Distortion", TRANS, [
             "M_Transition_Ripple", "M_Transition_Wave", "M_Transition_Warp", "M_Transition_V6",
-            "M_Zoom_Blur_Transition", "Transition_Export/M_Transition_Distortion",
+            "M_Zoom_Blur_Transition", "M_Transition_Distortion",
         ]),
     ],
 ]
