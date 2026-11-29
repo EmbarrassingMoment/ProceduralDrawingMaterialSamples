@@ -2,7 +2,7 @@
 
 Content 以下の Material / PostProcess マテリアルの全一覧。ジャンル別 Showcase レベルに載せるものを選ぶための作業用チェックリスト。
 
-- 対象: 178 件(M_ 137 / PP 41)
+- 対象: 175 件(M_ 137 / PP 38)
 - `採用` 列はジャンル別 Showcase レベルへの採用状況。空欄はどのレベルにも未掲載
   - Shape: 27 件(`Tools/BuildShowcaseShape.py`)
   - Seasons: 7 件(`Tools/BuildShowcaseSeasons.py`)
@@ -205,7 +205,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
-| Transition | M_FlipTransition | M | Surface |  |  |  | 0 |  |
+| Transition | M_FlipTransition | M | Surface |  | 2026-11-23 | 2026-11-23 | 0 |  |
 
 ## Materials/PostProcess
 
@@ -217,7 +217,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 |  | PP_Burn_Transition | PP | PostProcess | ✓ | 2025-07-11 | 2025-07-11 | 1 | MI: PPI_Burn_Transition |
 | PostProcess | PP_Burn_Transition_V2 | PP | PostProcess |  | 2026-04-06 | 2026-09-19 | 1 | MI: PPI_Burn_Transition_V2 |
 | PostProcess | PP_DamageVignette | PP | PostProcess |  | 2026-09-27 | 2026-09-27 | 1 | MI: PPI_DamageVignette |
-|  | PP_Flip_Transition | PP | PostProcess | ✓ | 2026-01-20 | 2026-06-13 | 3 | ⚠重複 / MI: PPI_Flip_Transition, PPI_Flip_Transition, PPI_Flip_Transition_V2 |
+|  | PP_Flip_Transition | PP | PostProcess | ✓ | 2026-01-20 | 2026-06-13 | 3 | MI: PPI_Flip_Transition, PPI_Flip_Transition, PPI_Flip_Transition_V2 |
 | PostProcess | PP_Glitch | PP | PostProcess |  | 2024-01-27 | 2024-01-27 | 0 |  |
 | PostProcess | PP_HalfTone | PP | PostProcess |  | 2025-08-30 | 2026-01-05 | 1 | MI: PPI_HalfTone |
 | PostProcess | PP_Half_Tone | PP | PostProcess | ✓ | 2025-06-28 | 2026-01-05 | 0 |  |
@@ -232,7 +232,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | PostProcess | PP_PageCurl | PP | PostProcess | ✓ | 2026-01-05 | 2026-05-18 | 1 | MI: PPI_PageCurl |
 |  | PP_Rect_Dissolve | PP | PostProcess |  | 2026-01-05 | 2026-01-05 | 0 |  |
 | PostProcess | PP_Rect_Transition | PP | PostProcess |  | 2025-12-30 | 2026-05-29 | 0 |  |
-| PostProcess | PP_ScanLine | PP | PostProcess | ✓ | 2026-03-16 | 2026-03-16 | 0 | ⚠重複 |
+| PostProcess | PP_ScanLine | PP | PostProcess | ✓ | 2026-03-16 | 2026-03-16 | 0 |  |
 |  | PP_Scanning_System | PP | PostProcess |  | 2026-01-05 | 2026-01-05 | 0 |  |
 | PostProcess | PP_SliceTransition | PP | PostProcess |  | 2026-08-03 | 2026-09-19 | 1 | MI: MI_PP_SliceTransition |
 | PostProcess | PP_Slice_Transition | PP | PostProcess | ✓ | 2024-11-24 | 2026-05-18 | 0 |  |
@@ -242,7 +242,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | PostProcess | PP_Transition_Ripple | PP | PostProcess | ✓ | 2025-05-24 | 2026-09-19 | 1 | MI: PPI_Transition_Ripple |
 |  | PP_Transition_Warp | PP | PostProcess |  | 2026-02-02 | 2026-03-16 | 1 | MI: PPI_Transition_Warp |
 | PostProcess | PP_Transition_Warp_V2 | PP | PostProcess |  | 2026-02-02 | 2026-09-19 | 0 |  |
-| PostProcess | PP_Transtion_Flip_V2 | PP | PostProcess | ✓ | 2026-03-16 | 2026-03-16 | 1 | ⚠重複 / MI: PPI_Transtion_Flip_V2 |
+| PostProcess | PP_Transtion_Flip_V2 | PP | PostProcess | ✓ | 2026-03-16 | 2026-03-16 | 1 | MI: PPI_Transtion_Flip_V2 |
 |  | PP_Triangle_Transition | PP | PostProcess |  | 2026-02-02 | 2026-02-02 | 1 | MI: PPI_Triangle_Transition |
 | PostProcess | PP_Triangle_Transition_V2 | PP | PostProcess |  | 2026-05-29 | 2026-05-29 | 0 |  |
 |  | PP_VHS_V1 | PP | PostProcess |  | 2024-12-28 | 2026-01-09 | 1 | MI: PPI_VHS |
@@ -260,9 +260,6 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
 |  | M_Warp_Effect | M | Surface |  | 2023-05-21 | 2026-01-22 | 1 | ⚠重複 / MI: MI_Warp_Effect |
-|  | PP_Flip_Transition | PP | PostProcess |  | 2026-02-02 | 2026-02-02 | 3 | ⚠重複 / MI: PPI_Flip_Transition, PPI_Flip_Transition, PPI_Flip_Transition_V2 |
-|  | PP_ScanLine | PP | PostProcess |  | 2026-03-16 | 2026-03-16 | 0 | ⚠重複 |
-|  | PP_Transtion_Flip_V2 | PP | PostProcess |  | 2026-02-02 | 2026-03-16 | 1 | ⚠重複 / MI: PPI_Transtion_Flip_V2 |
 
 ## Materials/SF
 
