@@ -128,28 +128,28 @@ How to read the tables:
 
 | Name | Folder | Domain | Showcase | Instances |
 |---|---|:--:|:--:|:--:|
-| M_Dot_Fade | Materials/Bonus/Fade/Dot | Surface | Dissolve | 1 |
-| M_Hex_Fade1 | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Fade2 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Hex_Fade_V3 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Hex_Learning | Materials/Bonus/Other | Surface | Dissolve |  |
-| M_Hex_Random_Fade | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Random_Noise | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Tiling_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_Hex_Tiling_Fade_V2 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Rect_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V2 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V3 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V4 | Materials/Bonus/Dissolve | Surface |  |  |
-| M_Rect_Dissolve_V5 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V6 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Soft_Rectangle_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Transition_Square | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_Triangle_Dissolve_V2 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Triangle_Dissolve_V3 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Triangle_Motion | Materials/Bonus/Other | Surface | Dissolve |  |
-| M_Triangle_Tilling_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_TriangleTiling | Materials/Bonus | Surface | Dissolve | 1 |
+| M_Dot_Fade | Materials/Dissolve/Fade/Dot | Surface | Dissolve | 1 |
+| M_Hex_Fade1 | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Fade2 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Hex_Fade_V3 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Hex_Learning | Materials/Dissolve/Other | Surface | Dissolve |  |
+| M_Hex_Random_Fade | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Random_Noise | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Tiling_Dissolve | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_Hex_Tiling_Fade_V2 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Rect_Dissolve | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V2 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V3 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V4 | Materials/Dissolve | Surface |  |  |
+| M_Rect_Dissolve_V5 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V6 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Soft_Rectangle_Dissolve | Materials/Dissolve | Surface | Dissolve |  |
+| M_Transition_Square | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_Triangle_Dissolve_V2 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Triangle_Dissolve_V3 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Triangle_Motion | Materials/Dissolve/Other | Surface | Dissolve |  |
+| M_Triangle_Tilling_Dissolve | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_TriangleTiling | Materials/Dissolve | Surface | Dissolve | 1 |
 
 ## Transitions
 
@@ -262,7 +262,6 @@ How to read the tables:
 | MF_ToUV | MaterialFunctions | 1 |
 | MF_GLSLMod | Materials | 1 |
 | MF_SDLightning | Materials |  |
-| MF_Twist | Materials/Bonus/MaterialFunction |  |
 | MF_TransformVector | Materials/Caustics | 1 |
 | MF_GLSLMod | Materials/Common | 1 |
 | MF_Burn_Noise | Materials/Function | 1 |
@@ -314,6 +313,7 @@ How to read the tables:
 | MF_SDBox | Materials/Function | 1 |
 | MF_SmootherStep | Materials/Function | 2 |
 | MF_SnowLayer | Materials/Function | 1 |
+| MF_Twist | Materials/Function |  |
 | MF_Warp_Line | Materials/Function | 1 |
 | MF_6Poly | Materials/Function/RaderChart | 3 |
 | MF_Rader_Chart | Materials/Function/RaderChart |  |
