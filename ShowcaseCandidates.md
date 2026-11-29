@@ -241,16 +241,16 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
 | PostProcess | PP_VHSV3 | PP | PostProcess |  | 2026-06-21 | 2026-07-05 | 0 |  |
 
-## Materials/SF
+## Materials/SciFi
 
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
-|  | M_Sci-fi_Circle | M | Surface |  | 2023-08-20 | 2023-08-20 | 1 | MI: MI_Sci-fi_Circle |
-|  | M_Sci-fi_Ring | M | Surface | ✓ | 2023-08-20 | 2023-08-20 | 1 | MI: MI_Sci-fi_Ring |
-|  | M_Sci-fi_Tunnel | M | Surface |  | 2023-08-20 | 2023-08-20 | 1 | MI: MI_Sci-fi_Tunnel |
-|  | M_Warp_Effect | M | Surface | ✓ | 2023-08-20 | 2023-08-20 | 1 | ⚠重複 / MI: MI_Warp_Effect |
-| UI_Graphic | M_Warp_Effect_UI | M | UI |  | 2026-05-18 | 2026-05-18 | 0 |  |
-|  | PP_Hex_Transition | PP | PostProcess |  | 2026-01-15 | 2026-05-18 | 1 | ⚠重複 / MI: PPI_Hex_Transition |
+|  | M_Sci-fi_Circle | M | Surface |  | 2023-08-20 | 2026-11-29 | 1 | MI: MI_Sci-fi_Circle |
+|  | M_Sci-fi_Ring | M | Surface | ✓ | 2023-08-20 | 2026-11-29 | 1 | MI: MI_Sci-fi_Ring |
+|  | M_Sci-fi_Tunnel | M | Surface |  | 2023-08-20 | 2026-11-29 | 1 | MI: MI_Sci-fi_Tunnel |
+|  | M_Warp_Effect | M | Surface | ✓ | 2023-08-20 | 2026-11-29 | 1 | ⚠重複 / MI: MI_Warp_Effect |
+| UI_Graphic | M_Warp_Effect_UI | M | UI |  | 2026-05-18 | 2026-11-29 | 0 |  |
+|  | PP_Hex_Transition | PP | PostProcess |  | 2026-01-15 | 2026-11-29 | 1 | ⚠重複 / MI: PPI_Hex_Transition |
 
 ## Materials/Warp
 
