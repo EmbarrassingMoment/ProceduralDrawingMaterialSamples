@@ -32,11 +32,10 @@ FOLDER_ORDER = [
     "Materials/SnowFlake", "Materials/Animation", "Materials/Hex",
     "Materials/Dissolve", "Materials/Dissolve/Other",
     "Materials/Dissolve/Fade/Dot", "Materials/Dissolve/Fade/Hex",
-    "Materials/Transition", "Materials/Transition/Transition_Export",
-    "Materials/Transitions/FlipTransition",
+    "Materials/Transition",
     "Materials/PostProcess", "Materials/PostProcess/MaterialFunctions/VHS",
     "Materials", "Materials/SF", "Materials/Warp", "Materials/Flare",
-    "Materials/Caustics", "Materials/SumiE", "Materials/Ui",
+    "Materials/Caustics", "Materials/Ui",
     "Materials/Ui/LoadingBoxes", "Materials/Ui/LoadingIcon",
     "Export", "Materials/Export", "WIP",
 ]
@@ -75,7 +74,7 @@ CATALOG_CATEGORIES = [
     ("Dissolve & Fade", "rectangle, triangle and hex dissolves, dot and hex fades",
      ["Materials/Dissolve"]),
     ("Transitions", "burn, flip, page curl, ripple, warp, zoom blur",
-     ["Materials/Transition", "Materials/Transitions"]),
+     ["Materials/Transition"]),
     ("Post Process", "VHS, old TV, glitch, night vision, halftone, sumi-e, speed lines, "
      "damage vignette, screen transitions",
      ["Materials/PostProcess"]),

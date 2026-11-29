@@ -118,8 +118,8 @@ How to read the tables:
 | M_Triangle_Animation_3 | Materials/Animation | Surface | Animation |  |
 | M_Tunnel | Materials/Animation | Surface |  |  |
 | M_TunnelV2 | Materials/Animation | Surface | Animation |  |
-| M_Warp_Effect | Materials | Surface |  | 1 |
 | M_Warp_Effect | Materials/SF | Surface |  | 1 |
+| M_Warp_Effect | Materials/Warp | Surface |  | 1 |
 | M_Warp_Effect2 | Materials/Warp | Surface |  |  |
 | M_Warp_Effect3 | Materials/Warp | Surface |  |  |
 | M_Warp_Effect_UI | Materials/SF | UI | UI_Graphic |  |
@@ -157,12 +157,12 @@ How to read the tables:
 |---|---|:--:|:--:|:--:|
 | M_Burn_Transition | Materials/Transition | Surface | Transition |  |
 | M_Flip_Transition | Materials/Transition | Surface | Transition |  |
-| M_FlipTransition | Materials/Transitions/FlipTransition | Surface | Transition |  |
+| M_FlipTransition | Materials/Transition | Surface | Transition |  |
 | M_Halftone_Transition_V2 | Materials/Transition | Surface | Transition | 1 |
 | M_HalfTone_V2 | Materials/Transition | Surface |  |  |
 | M_Page_Curl | Materials/Transition | Surface | Transition |  |
 | M_Rectangle_Transition | Materials/Transition | Surface | Transition |  |
-| M_Transition_Distortion | Materials/Transition/Transition_Export | Surface | Transition |  |
+| M_Transition_Distortion | Materials/Transition | Surface | Transition |  |
 | M_Transition_Ripple | Materials/Transition | Surface | Transition |  |
 | M_Transition_V6 | Materials/Transition | Surface | Transition |  |
 | M_Transition_Warp | Materials/Transition | Surface | Transition |  |
@@ -256,18 +256,15 @@ How to read the tables:
 | Name | Folder | Used by |
 |---|---|:--:|
 | MF_Seg4Cov | Export | 1 |
-| MF_CutShift | MaterialFunctions | 1 |
-| MF_EaseOutExpo | MaterialFunctions | 1 |
-| MF_GLSLMod | MaterialFunctions | 1 |
-| MF_ToUV | MaterialFunctions | 1 |
 | MF_GLSLMod | Materials | 1 |
-| MF_SDLightning | Materials |  |
 | MF_TransformVector | Materials/Caustics | 1 |
 | MF_GLSLMod | Materials/Common | 1 |
 | MF_Burn_Noise | Materials/Function | 1 |
 | MF_CalcField | Materials/Function | 1 |
+| MF_CalculateLayer | Materials/Function | 1 |
 | MF_Capsule | Materials/Function | 1 |
 | MF_Create_Sine_Wave | Materials/Function | 1 |
+| MF_CutShift | Materials/Function | 1 |
 | MF_Draw4PointStar | Materials/Function | 1 |
 | MF_Draw4PointStar2 | Materials/Function | 1 |
 | MF_Draw5PointStar_V2 | Materials/Function | 1 |
@@ -304,19 +301,24 @@ How to read the tables:
 | MF_DrawTilingSoftRectangle | Materials/Function |  |
 | MF_DrawTriangleTiling | Materials/Function | 1 |
 | MF_DrawYinYang | Materials/Function | 1 |
+| MF_EaseOutExpo | Materials/Function | 1 |
 | MF_ECG | Materials/Function | 1 |
+| MF_GLSLMod | Materials/Function | 1 |
 | MF_HalftoneDot | Materials/Function | 2 |
 | MF_MetaBall_Particle | Materials/Function | 1 |
 | MF_N21 | Materials/Function | 2 |
 | MF_Procedural_Rainbow | Materials/Function | 1 |
+| MF_QuadTile | Materials/Function | 4 |
 | MF_Sci-Fi_Circle | Materials/Function | 1 |
 | MF_SDBox | Materials/Function | 1 |
+| MF_SDLightning | Materials/Function |  |
 | MF_SmootherStep | Materials/Function | 2 |
 | MF_SnowLayer | Materials/Function | 1 |
+| MF_ToUV | Materials/Function | 1 |
 | MF_Twist | Materials/Function |  |
 | MF_Warp_Line | Materials/Function | 1 |
-| MF_6Poly | Materials/Function/RaderChart | 3 |
-| MF_Rader_Chart | Materials/Function/RaderChart |  |
+| MF_6Poly | Materials/Function/RadarChart | 3 |
+| MF_Rader_Chart | Materials/Function/RadarChart |  |
 | MF_DrawBoxLine | Materials/Function/Util | 1 |
 | MF_Ellipsoid | Materials/Function/Util | 1 |
 | MF_Generate_Block_Noise | Materials/Function/Util |  |
@@ -324,8 +326,6 @@ How to read the tables:
 | MF_Posterize | Materials/Function/Util |  |
 | MF_SmoothMax | Materials/Function/Util |  |
 | MF_SmoothMin | Materials/Function/Util | 2 |
-| MF_CalculateLayer | Materials/Function/etc | 1 |
-| MF_QuadTile | Materials/Functions | 4 |
 | MF_Seg4Cov | Materials/Functions |  |
 | MF_BezelMask | Materials/PostProcess/MaterialFunctions/VHS | 1 |
 | MF_Blink | Materials/PostProcess/MaterialFunctions/VHS | 1 |
