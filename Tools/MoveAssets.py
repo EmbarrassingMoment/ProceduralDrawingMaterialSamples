@@ -3,9 +3,9 @@
 移動表 (テキストファイル) を環境変数 MOVE_PLAN で渡す。1 行に 1 件、`移動元 -> 移動先フォルダ`:
 
     # フォルダを書くと直下のアセットだけを動かす (サブフォルダは別の行に書く)
-    /Game/Materials/Functions -> /Game/Materials/Function
+    /Game/Materials/OldFolder -> /Game/Materials/NewFolder
     # アセットを書くとそれだけを動かす
-    /Game/Materials/MF_SDLightning -> /Game/Materials/Function
+    /Game/Materials/OldFolder/Sub/M_Example -> /Game/Materials/NewFolder
 
 既定はドライランで、何が動くか、保存し直す参照元、問題点だけを出す。
 実際に動かすときは MOVE_APPLY=1、終わったらエディタを閉じるなら MOVE_QUIT=1 を付ける。
@@ -104,7 +104,7 @@ def empty_folders(rules):
     for src, _ in rules:
         folder = src if eal.does_directory_exist(src) and not eal.does_asset_exist(src) \
             else src.rsplit("/", 1)[0]
-        while folder.count("/") > 2:          # /Game/<x> より上は見ない
+        while folder.count("/") > 1:          # /Game そのものは見ない
             cands.add(folder)
             folder = folder.rsplit("/", 1)[0]
     return [f for f in sorted(cands, key=lambda f: -f.count("/"))
