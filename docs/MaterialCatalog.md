@@ -88,14 +88,14 @@ How to read the tables:
 | M_Flare | Materials/Flare | Surface |  |  |
 | M_Flare_V2 | Materials/Flare | Surface |  |  |
 | M_Glitch | Materials/Animation | Surface | Animation |  |
-| M_Hex_Animation | Materials/Hex | Surface |  |  |
-| M_Hex_Animation_V3 | Materials/Hex | Surface |  |  |
-| M_Hex_Animation_V4 | Materials/Hex | Surface |  |  |
-| M_Hex_Animatoin_V2 | Materials/Hex | Surface |  |  |
-| M_Hex_Dissolve | Materials/Hex | Surface |  |  |
-| M_Hex_V2 | Materials/Hex | Surface |  | 1 |
-| M_HexTiling | Materials/Hex | Surface |  | 1 |
-| M_HexTiling_V3 | Materials/Hex | Surface |  | 1 |
+| M_Hex_Animation | Materials/Hex | Surface | Hex |  |
+| M_Hex_Animation_V3 | Materials/Hex | Surface | Hex |  |
+| M_Hex_Animation_V4 | Materials/Hex | Surface | Hex |  |
+| M_Hex_Animatoin_V2 | Materials/Hex | Surface | Hex |  |
+| M_Hex_Dissolve | Materials/Hex | Surface | Hex |  |
+| M_Hex_V2 | Materials/Hex | Surface | Hex | 1 |
+| M_HexTiling | Materials/Hex | Surface | Hex | 1 |
+| M_HexTiling_V3 | Materials/Hex | Surface | Hex | 1 |
 | M_Pulse | Materials/Animation | Surface | Animation |  |
 | M_Pulse_Animation | Materials/Animation | Surface | Animation |  |
 | M_Rainbow_Sample | Materials/Animation | Surface | Animation |  |
@@ -118,8 +118,8 @@ How to read the tables:
 | M_Triangle_Animation_3 | Materials/Animation | Surface | Animation |  |
 | M_Tunnel | Materials/Animation | Surface |  |  |
 | M_TunnelV2 | Materials/Animation | Surface | Animation |  |
-| M_Warp_Effect | Materials | Surface |  | 1 |
 | M_Warp_Effect | Materials/SF | Surface |  | 1 |
+| M_Warp_Effect | Materials/Warp | Surface |  | 1 |
 | M_Warp_Effect2 | Materials/Warp | Surface |  |  |
 | M_Warp_Effect3 | Materials/Warp | Surface |  |  |
 | M_Warp_Effect_UI | Materials/SF | UI | UI_Graphic |  |
@@ -128,28 +128,28 @@ How to read the tables:
 
 | Name | Folder | Domain | Showcase | Instances |
 |---|---|:--:|:--:|:--:|
-| M_Dot_Fade | Materials/Bonus/Fade/Dot | Surface | Dissolve | 1 |
-| M_Hex_Fade1 | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Fade2 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Hex_Fade_V3 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Hex_Learning | Materials/Bonus/Other | Surface | Dissolve |  |
-| M_Hex_Random_Fade | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Random_Noise | Materials/Bonus/Fade/Hex | Surface | Dissolve | 1 |
-| M_Hex_Tiling_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_Hex_Tiling_Fade_V2 | Materials/Bonus/Fade/Hex | Surface | Dissolve |  |
-| M_Rect_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V2 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V3 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V4 | Materials/Bonus/Dissolve | Surface |  |  |
-| M_Rect_Dissolve_V5 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Rect_Dissolve_V6 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Soft_Rectangle_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Transition_Square | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_Triangle_Dissolve_V2 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Triangle_Dissolve_V3 | Materials/Bonus/Dissolve | Surface | Dissolve |  |
-| M_Triangle_Motion | Materials/Bonus/Other | Surface | Dissolve |  |
-| M_Triangle_Tilling_Dissolve | Materials/Bonus/Dissolve | Surface | Dissolve | 1 |
-| M_TriangleTiling | Materials/Bonus | Surface |  | 1 |
+| M_Dot_Fade | Materials/Dissolve/Fade/Dot | Surface | Dissolve | 1 |
+| M_Hex_Fade1 | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Fade2 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Hex_Fade_V3 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Hex_Learning | Materials/Dissolve/Other | Surface | Dissolve |  |
+| M_Hex_Random_Fade | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Random_Noise | Materials/Dissolve/Fade/Hex | Surface | Dissolve | 1 |
+| M_Hex_Tiling_Dissolve | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_Hex_Tiling_Fade_V2 | Materials/Dissolve/Fade/Hex | Surface | Dissolve |  |
+| M_Rect_Dissolve | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V2 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V3 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V4 | Materials/Dissolve | Surface |  |  |
+| M_Rect_Dissolve_V5 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Rect_Dissolve_V6 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Soft_Rectangle_Dissolve | Materials/Dissolve | Surface | Dissolve |  |
+| M_Transition_Square | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_Triangle_Dissolve_V2 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Triangle_Dissolve_V3 | Materials/Dissolve | Surface | Dissolve |  |
+| M_Triangle_Motion | Materials/Dissolve/Other | Surface | Dissolve |  |
+| M_Triangle_Tilling_Dissolve | Materials/Dissolve | Surface | Dissolve | 1 |
+| M_TriangleTiling | Materials/Dissolve | Surface | Dissolve | 1 |
 
 ## Transitions
 
@@ -157,12 +157,12 @@ How to read the tables:
 |---|---|:--:|:--:|:--:|
 | M_Burn_Transition | Materials/Transition | Surface | Transition |  |
 | M_Flip_Transition | Materials/Transition | Surface | Transition |  |
-| M_FlipTransition | Materials/Transitions/FlipTransition | Surface | Transition |  |
+| M_FlipTransition | Materials/Transition | Surface | Transition |  |
 | M_Halftone_Transition_V2 | Materials/Transition | Surface | Transition | 1 |
 | M_HalfTone_V2 | Materials/Transition | Surface |  |  |
 | M_Page_Curl | Materials/Transition | Surface | Transition |  |
 | M_Rectangle_Transition | Materials/Transition | Surface | Transition |  |
-| M_Transition_Distortion | Materials/Transition/Transition_Export | Surface | Transition |  |
+| M_Transition_Distortion | Materials/Transition | Surface | Transition |  |
 | M_Transition_Ripple | Materials/Transition | Surface | Transition |  |
 | M_Transition_V6 | Materials/Transition | Surface | Transition |  |
 | M_Transition_Warp | Materials/Transition | Surface | Transition |  |
@@ -253,19 +253,15 @@ How to read the tables:
 | Name | Folder | Used by |
 |---|---|:--:|
 | MF_Seg4Cov | Export | 1 |
-| MF_CutShift | MaterialFunctions | 1 |
-| MF_EaseOutExpo | MaterialFunctions | 1 |
-| MF_GLSLMod | MaterialFunctions | 1 |
-| MF_ToUV | MaterialFunctions | 1 |
 | MF_GLSLMod | Materials | 1 |
-| MF_SDLightning | Materials |  |
-| MF_Twist | Materials/Bonus/MaterialFunction |  |
 | MF_TransformVector | Materials/Caustics | 1 |
 | MF_GLSLMod | Materials/Common | 1 |
 | MF_Burn_Noise | Materials/Function | 1 |
 | MF_CalcField | Materials/Function | 1 |
+| MF_CalculateLayer | Materials/Function | 1 |
 | MF_Capsule | Materials/Function | 1 |
 | MF_Create_Sine_Wave | Materials/Function | 1 |
+| MF_CutShift | Materials/Function | 1 |
 | MF_Draw4PointStar | Materials/Function | 1 |
 | MF_Draw4PointStar2 | Materials/Function | 1 |
 | MF_Draw5PointStar_V2 | Materials/Function | 1 |
@@ -302,18 +298,24 @@ How to read the tables:
 | MF_DrawTilingSoftRectangle | Materials/Function |  |
 | MF_DrawTriangleTiling | Materials/Function | 1 |
 | MF_DrawYinYang | Materials/Function | 1 |
+| MF_EaseOutExpo | Materials/Function | 1 |
 | MF_ECG | Materials/Function | 1 |
+| MF_GLSLMod | Materials/Function | 1 |
 | MF_HalftoneDot | Materials/Function | 2 |
 | MF_MetaBall_Particle | Materials/Function | 1 |
 | MF_N21 | Materials/Function | 2 |
 | MF_Procedural_Rainbow | Materials/Function | 1 |
+| MF_QuadTile | Materials/Function | 4 |
 | MF_Sci-Fi_Circle | Materials/Function | 1 |
 | MF_SDBox | Materials/Function | 1 |
+| MF_SDLightning | Materials/Function |  |
 | MF_SmootherStep | Materials/Function | 2 |
 | MF_SnowLayer | Materials/Function | 1 |
+| MF_ToUV | Materials/Function | 1 |
+| MF_Twist | Materials/Function |  |
 | MF_Warp_Line | Materials/Function | 1 |
-| MF_6Poly | Materials/Function/RaderChart | 3 |
-| MF_Rader_Chart | Materials/Function/RaderChart |  |
+| MF_6Poly | Materials/Function/RadarChart | 3 |
+| MF_Rader_Chart | Materials/Function/RadarChart |  |
 | MF_DrawBoxLine | Materials/Function/Util | 1 |
 | MF_Ellipsoid | Materials/Function/Util | 1 |
 | MF_Generate_Block_Noise | Materials/Function/Util |  |
@@ -321,8 +323,6 @@ How to read the tables:
 | MF_Posterize | Materials/Function/Util |  |
 | MF_SmoothMax | Materials/Function/Util |  |
 | MF_SmoothMin | Materials/Function/Util | 2 |
-| MF_CalculateLayer | Materials/Function/etc | 1 |
-| MF_QuadTile | Materials/Functions | 4 |
 | MF_Seg4Cov | Materials/Functions |  |
 | MF_BezelMask | Materials/PostProcess/MaterialFunctions/VHS | 1 |
 | MF_Blink | Materials/PostProcess/MaterialFunctions/VHS | 1 |
