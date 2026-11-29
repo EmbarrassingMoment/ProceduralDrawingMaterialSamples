@@ -30,8 +30,8 @@ FOLDER_ORDER = [
     "Materials/Shape", "Materials/SDF", "Materials/Icon",
     "Materials/Leaf/Ginkgo", "Materials/Leaf/MapleLeaf", "Materials/YinYang",
     "Materials/SnowFlake", "Materials/Animation", "Materials/Hex",
-    "Materials/Bonus", "Materials/Bonus/Other", "Materials/Bonus/Dissolve",
-    "Materials/Bonus/Fade/Dot", "Materials/Bonus/Fade/Hex",
+    "Materials/Dissolve", "Materials/Dissolve/Other",
+    "Materials/Dissolve/Fade/Dot", "Materials/Dissolve/Fade/Hex",
     "Materials/Transition", "Materials/Transition/Transition_Export",
     "Materials/Transitions/FlipTransition",
     "Materials/PostProcess", "Materials/PostProcess/MaterialFunctions/VHS",
@@ -73,7 +73,7 @@ CATALOG_CATEGORIES = [
      ["Materials/Animation", "Materials/Hex", "Materials/SF", "Materials/Warp",
       "Materials/Flare", "Materials/Caustics", "Materials"]),
     ("Dissolve & Fade", "rectangle, triangle and hex dissolves, dot and hex fades",
-     ["Materials/Bonus"]),
+     ["Materials/Dissolve"]),
     ("Transitions", "burn, flip, page curl, ripple, warp, zoom blur",
      ["Materials/Transition", "Materials/Transitions"]),
     ("Post Process", "VHS, old TV, glitch, night vision, halftone, sumi-e, speed lines, "
@@ -191,20 +191,37 @@ def git_dates():
         ["git", "log", "--name-status", "-M10%", "--format=@@%ad", "--date=short", "--", "Content"],
         text=True, encoding="utf-8", errors="replace")
     added, updated, renamed_from, date = {}, {}, {}, None
+    gone, born = defaultdict(list), defaultdict(list)   # 今のコミットで消えた / 増えたパス (ファイル名ごと)
+
+    def pair_moves():
+        # 中身の書き換えが大きいと -M10% でも拾えず、移動が D と A に分かれる
+        # (2026-11-29 の Bonus -> Dissolve で 2 件)。同じコミットで同じファイル名が
+        # 1 つだけ消えて 1 つだけ増えたものは移動とみなす
+        for name, new in born.items():
+            old = gone.get(name, [])
+            if len(new) == 1 and len(old) == 1:
+                renamed_from.setdefault(new[0], old[0])
+        gone.clear()
+        born.clear()
+
     for line in log.splitlines():
         if line.startswith("@@"):
+            pair_moves()
             date = line[2:]
             continue
         parts = line.split("\t")
         if len(parts) < 2 or not re.match(r"^[AMDRC]\d*$", parts[0]):
             continue
         path = parts[-1]
+        if parts[0] in ("D", "A"):
+            (gone if parts[0] == "D" else born)[path.rsplit("/", 1)[-1]].append(path)
         if parts[0].startswith(("R", "C")) and len(parts) >= 3:
             # 閾値を緩めてあるので、ファイル名が同じ移動だけを履歴の続きとみなす
             if parts[1].rsplit("/", 1)[-1] == path.rsplit("/", 1)[-1]:
                 renamed_from.setdefault(path, parts[1])
         updated.setdefault(path, date)   # 最初に出た = 最新
         added[path] = date               # 最後に出た = 最古
+    pair_moves()
 
     def origin(path):
         seen = set()
