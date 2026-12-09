@@ -34,7 +34,7 @@ FOLDER_ORDER = [
     "Materials/Dissolve/Fade/Dot", "Materials/Dissolve/Fade/Hex",
     "Materials/Transition",
     "Materials/PostProcess", "Materials/PostProcess/MaterialFunctions/VHS",
-    "Materials", "Materials/SF", "Materials/Warp", "Materials/Flare",
+    "Materials", "Materials/SciFi", "Materials/Warp", "Materials/Flare",
     "Materials/Caustics", "Materials/Ui",
     "Materials/Ui/LoadingBoxes", "Materials/Ui/LoadingIcon",
     "Export", "Materials/Export", "WIP",
@@ -69,7 +69,7 @@ CATALOG_CATEGORIES = [
      ["Materials/Leaf", "Materials/SnowFlake"]),
     ("Animation & Effects", "ECG, waves, tunnels, spirals, hex patterns, sci-fi rings, warp, "
      "lens flare, caustics",
-     ["Materials/Animation", "Materials/Hex", "Materials/SF", "Materials/Warp",
+     ["Materials/Animation", "Materials/Hex", "Materials/SciFi", "Materials/Warp",
       "Materials/Flare", "Materials/Caustics", "Materials"]),
     ("Dissolve & Fade", "rectangle, triangle and hex dissolves, dot and hex fades",
      ["Materials/Dissolve"]),

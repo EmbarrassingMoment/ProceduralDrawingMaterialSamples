@@ -36,7 +36,7 @@ PP = "/Game/Materials/PostProcess"
 # 採用ルールは Showcase_Shape と同じで、_V2 / V3 があればそちらを採用する。
 #   除外: PP_Burn_Transition, PP_Flip_Transition, PP_Hex_Transition, PP_NVG,
 #         PP_Transition_Warp, PP_Triangle_Transition, PP_VHS_V1, PP_VHS_V2
-# 同名の別アセット (Export/PP_Halftone_Color, SF/PP_Hex_Transition) と WIP は入れない。
+# 同名の別アセット (Export/PP_Halftone_Color, SciFi/PP_Hex_Transition) と WIP は入れない。
 # インスタンス (PPI_) ではなく元のマテリアルを既定値のまま見せる。
 #
 # 既定値のままでは効果が見えないので外したもの (時間をずらして 6 回撮って確認した):
