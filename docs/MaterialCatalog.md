@@ -102,9 +102,9 @@ How to read the tables:
 | M_Rainbow_Wave | Materials/Animation | Surface | Animation |  |
 | M_Rect_Animation | Materials/Animation | Surface | Animation |  |
 | M_Rect_Transtition | Materials/Animation | Surface | Animation | 1 |
-| M_Sci-fi_Circle | Materials/SF | Surface |  | 1 |
-| M_Sci-fi_Ring | Materials/SF | Surface |  | 1 |
-| M_Sci-fi_Tunnel | Materials/SF | Surface |  | 1 |
+| M_Sci-fi_Circle | Materials/SciFi | Surface |  | 1 |
+| M_Sci-fi_Ring | Materials/SciFi | Surface |  | 1 |
+| M_Sci-fi_Tunnel | Materials/SciFi | Surface |  | 1 |
 | M_Simple_Wave | Materials/Animation | Surface | Animation |  |
 | M_Sine_Wave | Materials/Animation | Surface | Animation |  |
 | M_SpeedLine | Materials/Animation | Surface | Animation | 1 |
@@ -118,11 +118,11 @@ How to read the tables:
 | M_Triangle_Animation_3 | Materials/Animation | Surface | Animation |  |
 | M_Tunnel | Materials/Animation | Surface |  |  |
 | M_TunnelV2 | Materials/Animation | Surface | Animation |  |
-| M_Warp_Effect | Materials/SF | Surface |  | 1 |
+| M_Warp_Effect | Materials/SciFi | Surface |  | 1 |
 | M_Warp_Effect | Materials/Warp | Surface |  | 1 |
 | M_Warp_Effect2 | Materials/Warp | Surface |  |  |
 | M_Warp_Effect3 | Materials/Warp | Surface |  |  |
-| M_Warp_Effect_UI | Materials/SF | UI | UI_Graphic |  |
+| M_Warp_Effect_UI | Materials/SciFi | UI | UI_Graphic |  |
 
 ## Dissolve & Fade
 
@@ -187,7 +187,7 @@ How to read the tables:
 | PP_Halftone_Color | Materials/PostProcess | Post Process | PostProcess |  |
 | PP_Hex_Fade | Materials/PostProcess | Post Process | PostProcess |  |
 | PP_Hex_Transition | Materials/PostProcess | Post Process |  | 1 |
-| PP_Hex_Transition | Materials/SF | Post Process |  | 1 |
+| PP_Hex_Transition | Materials/SciFi | Post Process |  | 1 |
 | PP_Hex_Transition_V2 | Materials/PostProcess | Post Process | PostProcess |  |
 | PP_Hypnosis_Transition | Materials/PostProcess | Post Process | PostProcess |  |
 | PP_NVG | Materials/PostProcess | Post Process |  | 1 |

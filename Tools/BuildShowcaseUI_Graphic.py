@@ -38,14 +38,14 @@ MATERIALS = "/Game/Materials"
 
 # マテリアルドメインが UI のものだけを並べる。
 #   Illustration: M_2DLemon はレモンの輪切り (静止、半透明)
-#   Background: M_Warp_Effect_UI は SF/M_Warp_Effect の UI 版で、時間でループする。
+#   Background: M_Warp_Effect_UI は SciFi/M_Warp_Effect の UI 版で、時間でループする。
 #               Surface 版の M_Warp_Effect はウィジェットに描けないので入れない
 GROUPS = [
     ("Illustration", MATERIALS, [
         "Ui/M_2DLemon",
     ]),
     ("Background", MATERIALS, [
-        "SF/M_Warp_Effect_UI",
+        "SciFi/M_Warp_Effect_UI",
     ]),
 ]
 
