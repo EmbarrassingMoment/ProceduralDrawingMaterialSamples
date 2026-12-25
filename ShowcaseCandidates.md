@@ -2,7 +2,7 @@
 
 Content 以下の Material / PostProcess マテリアルの全一覧。ジャンル別 Showcase レベルに載せるものを選ぶための作業用チェックリスト。
 
-- 対象: 175 件(M_ 137 / PP 38)
+- 対象: 176 件(M_ 138 / PP 38)
 - `採用` 列はジャンル別 Showcase レベルへの採用状況。空欄はどのレベルにも未掲載
   - Shape: 27 件(`Tools/BuildShowcaseShape.py`)
   - Seasons: 7 件(`Tools/BuildShowcaseSeasons.py`)
@@ -12,7 +12,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
   - Hex: 8 件(`Tools/BuildShowcaseHex.py`)
   - PostProcess: 27 件(`Tools/BuildShowcasePostProcess.py`)
   - UI_LoadingIcon: 5 件(`Tools/BuildShowcaseUI_LoadingIcon.py`)
-  - UI_Status: 4 件(`Tools/BuildShowcaseUI_Status.py`)
+  - UI_Status: 5 件(`Tools/BuildShowcaseUI_Status.py`)
   - UI_Graphic: 2 件(`Tools/BuildShowcaseUI_Graphic.py`)
 - `旧` 列は初代 Showcase.umap に配置済みのもの
 - `MI` 列はそのマテリアルを親にする Material Instance の数。バリエーション展示の目安
@@ -233,7 +233,7 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | PostProcess | PP_Triangle_Transition_V2 | PP | PostProcess |  | 2026-05-29 | 2026-05-29 | 0 |  |
 |  | PP_VHS_V1 | PP | PostProcess |  | 2024-12-28 | 2026-01-09 | 1 | MI: PPI_VHS |
 |  | PP_VHS_V2 | PP | PostProcess |  | 2026-01-09 | 2026-01-09 | 1 | MI: PPI_VHS_V2 |
-| PostProcess | PP_VortexDrainTransition | PP | PostProcess |  | 2026-07-14 | 2026-09-19 | 1 | MI: MI_PP_VortexDrainTransition |
+| PostProcess | PP_VortexDrainTransition | PP | PostProcess |  | 2026-07-14 | 2026-12-08 | 1 | MI: MI_PP_VortexDrainTransition |
 
 ## Materials/PostProcess/MaterialFunctions/VHS
 
@@ -325,3 +325,9 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
 |  | M_BreakGlassTransition | M | PostProcess |  | 2026-07-05 | 2026-07-05 | 1 | MI: MI_BreakGlassTransition |
+
+## Materials/Ui/RadarChart
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| UI_Status | M_RadarChart | M | UI |  | 2026-11-22 | 2026-11-22 | 1 | MI: MI_RadarChart |
