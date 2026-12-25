@@ -2,7 +2,7 @@
 
 Content 以下の Material / PostProcess マテリアルの全一覧。ジャンル別 Showcase レベルに載せるものを選ぶための作業用チェックリスト。
 
-- 対象: 175 件(M_ 137 / PP 38)
+- 対象: 180 件(M_ 142 / PP 38)
 - `採用` 列はジャンル別 Showcase レベルへの採用状況。空欄はどのレベルにも未掲載
   - Shape: 27 件(`Tools/BuildShowcaseShape.py`)
   - Seasons: 7 件(`Tools/BuildShowcaseSeasons.py`)
@@ -10,10 +10,10 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
   - Transition: 12 件(`Tools/BuildShowcaseTransition.py`)
   - Dissolve: 21 件(`Tools/BuildShowcaseDissolve.py`)
   - Hex: 8 件(`Tools/BuildShowcaseHex.py`)
-  - PostProcess: 27 件(`Tools/BuildShowcasePostProcess.py`)
+  - PostProcess: 29 件(`Tools/BuildShowcasePostProcess.py`)
   - UI_LoadingIcon: 5 件(`Tools/BuildShowcaseUI_LoadingIcon.py`)
-  - UI_Status: 4 件(`Tools/BuildShowcaseUI_Status.py`)
-  - UI_Graphic: 2 件(`Tools/BuildShowcaseUI_Graphic.py`)
+  - UI_Status: 5 件(`Tools/BuildShowcaseUI_Status.py`)
+  - UI_Graphic: 4 件(`Tools/BuildShowcaseUI_Graphic.py`)
 - `旧` 列は初代 Showcase.umap に配置済みのもの
 - `MI` 列はそのマテリアルを親にする Material Instance の数。バリエーション展示の目安
 - `追加` / `更新` は git 履歴上の日付。`⚠重複` は同名アセットが別フォルダにもあるもの
@@ -233,13 +233,25 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | PostProcess | PP_Triangle_Transition_V2 | PP | PostProcess |  | 2026-05-29 | 2026-05-29 | 0 |  |
 |  | PP_VHS_V1 | PP | PostProcess |  | 2024-12-28 | 2026-01-09 | 1 | MI: PPI_VHS |
 |  | PP_VHS_V2 | PP | PostProcess |  | 2026-01-09 | 2026-01-09 | 1 | MI: PPI_VHS_V2 |
-| PostProcess | PP_VortexDrainTransition | PP | PostProcess |  | 2026-07-14 | 2026-09-19 | 1 | MI: MI_PP_VortexDrainTransition |
+| PostProcess | PP_VortexDrainTransition | PP | PostProcess |  | 2026-07-14 | 2026-12-08 | 1 | MI: MI_PP_VortexDrainTransition |
 
 ## Materials/PostProcess/MaterialFunctions/VHS
 
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
 | PostProcess | PP_VHSV3 | PP | PostProcess |  | 2026-06-21 | 2026-07-05 | 0 |  |
+
+## Materials/PostProcess/BinocularView
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| PostProcess | M_BinocularView | M | PostProcess |  | 2026-12-25 | 2026-12-25 | 0 |  |
+
+## Materials/PostProcess/ShojiSlide
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| PostProcess | M_ShojiSlide | M | PostProcess |  | 2026-12-25 | 2026-12-25 | 0 |  |
 
 ## Materials/SciFi
 
@@ -307,6 +319,24 @@ Content 以下の Material / PostProcess マテリアルの全一覧。ジャン
 | 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
 |:--:|---|:--:|:--:|:--:|---|---|:--:|---|
 | UI_LoadingIcon | M_LoadingIcon | M | UI |  | 2026-10-10 | 2026-10-10 | 0 |  |
+
+## Materials/Ui/RadarChart
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| UI_Status | M_RadarChart | M | UI |  | 2026-11-22 | 2026-11-22 | 1 | MI: MI_RadarChart |
+
+## Materials/Ui/Mitsudomoe
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| UI_Graphic | M_Mitsudomoe | M | UI |  | 2026-12-25 | 2026-12-25 | 0 |  |
+
+## Materials/Ui/SynthwaveXmas
+
+| 採用 | 名前 | 種別 | ドメイン | 旧 | 追加 | 更新 | MI | 備考 |
+|:--:|---|:--:|:--:|:--:|---|---|:--:|---|
+| UI_Graphic | M_SynthwaveXmas | M | UI |  | 2026-12-25 | 2026-12-25 | 0 |  |
 
 ## Export
 

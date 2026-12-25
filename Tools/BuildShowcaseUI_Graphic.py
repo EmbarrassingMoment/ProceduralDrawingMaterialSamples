@@ -37,12 +37,15 @@ OUTLINER_FOLDER = "Showcase_UI_Graphic"
 MATERIALS = "/Game/Materials"
 
 # マテリアルドメインが UI のものだけを並べる。
-#   Illustration: M_2DLemon はレモンの輪切り (静止、半透明)
+#   Illustration: M_2DLemon はレモンの輪切り、M_Mitsudomoe は三つ巴 (どちらも静止)。
+#                 M_SynthwaveXmas は 16 秒でループする
+#                 クリスマスの一枚絵。画面全体に描く前提の絵なので、枠を 16:9 にする
 #   Background: M_Warp_Effect_UI は SciFi/M_Warp_Effect の UI 版で、時間でループする。
 #               Surface 版の M_Warp_Effect はウィジェットに描けないので入れない
 GROUPS = [
     ("Illustration", MATERIALS, [
-        "Ui/M_2DLemon",
+        "Ui/M_2DLemon", "Ui/Mitsudomoe/M_Mitsudomoe",
+        ("Ui/SynthwaveXmas/M_SynthwaveXmas", 640.0, 360.0),
     ]),
     ("Background", MATERIALS, [
         "SciFi/M_Warp_Effect_UI",
