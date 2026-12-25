@@ -34,9 +34,11 @@ FOLDER_ORDER = [
     "Materials/Dissolve/Fade/Dot", "Materials/Dissolve/Fade/Hex",
     "Materials/Transition",
     "Materials/PostProcess", "Materials/PostProcess/MaterialFunctions/VHS",
+    "Materials/PostProcess/BinocularView", "Materials/PostProcess/ShojiSlide",
     "Materials", "Materials/SciFi", "Materials/Warp", "Materials/Flare",
     "Materials/Caustics", "Materials/Ui",
     "Materials/Ui/LoadingBoxes", "Materials/Ui/LoadingIcon",
+    "Materials/Ui/RadarChart", "Materials/Ui/Mitsudomoe", "Materials/Ui/SynthwaveXmas",
     "Export", "Materials/Export", "WIP",
 ]
 
@@ -76,9 +78,10 @@ CATALOG_CATEGORIES = [
     ("Transitions", "burn, flip, page curl, ripple, warp, zoom blur",
      ["Materials/Transition"]),
     ("Post Process", "VHS, old TV, glitch, night vision, halftone, sumi-e, speed lines, "
-     "damage vignette, screen transitions",
+     "damage vignette, binocular view, screen transitions",
      ["Materials/PostProcess"]),
-    ("UI", "loading icons, gauges, radar chart, 7- and 14-segment displays, potion, outline",
+    ("UI", "loading icons, gauges, radar chart, 7- and 14-segment displays, potion, outline, "
+     "mitsudomoe crest, synthwave Christmas screen",
      ["Materials/Ui", "Export"]),
     ("Work in Progress", "unfinished materials", ["WIP"]),
 ]

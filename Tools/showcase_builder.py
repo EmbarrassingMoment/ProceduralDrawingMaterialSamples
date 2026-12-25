@@ -506,6 +506,7 @@ def build_widget(widget_path, groups, layout, log):
     """groups のマテリアルを並べたウィジェットを組み立てて保存し、(ウィジェット, 置いた数, 見つからなかったパス) を返す。
 
     groups は (グループ名, 既定フォルダ, [マテリアル名...]) のリスト。名前の扱いは build() と同じ。
+    画面全体に描く前提の絵は正方形の枠だと左右が切れるので、名前の代わりに (名前, 幅, 高さ) も書ける。
     """
     wbp = _open_widget_blueprint(widget_path, log)
     h_center = unreal.HorizontalAlignment.H_ALIGN_CENTER
@@ -532,7 +533,9 @@ def build_widget(widget_path, groups, layout, log):
                                        0.0, layout.heading_gap))
         row = None
         n_in_group = 0
-        for name in names:
+        for entry in names:
+            name, width, height = (entry if isinstance(entry, tuple)
+                                   else (entry, layout.cell_size, layout.cell_size))
             path = name if name.startswith("/Game/") else gfolder + "/" + name
             short = path.rsplit("/", 1)[-1]
             mat = unreal.load_asset(path)
@@ -552,8 +555,8 @@ def build_widget(widget_path, groups, layout, log):
             cell.set_brush_color(_linear(layout.cell_background))
             cell.set_padding(unreal.Margin(0.0, 0.0, 0.0, 0.0))
             size, _ = _add_widget(wbp, unreal.SizeBox, "Size_" + short, cell)
-            size.set_width_override(layout.cell_size)
-            size.set_height_override(layout.cell_size)
+            size.set_width_override(width)
+            size.set_height_override(height)
             image, _ = _add_widget(wbp, unreal.Image, "Icon_" + short, size)
             image.set_brush_from_material(mat)
             label, slot = _add_widget(wbp, unreal.TextBlock, "Label_" + short, item)

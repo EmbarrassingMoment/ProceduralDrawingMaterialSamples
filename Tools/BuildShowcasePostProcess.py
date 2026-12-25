@@ -52,13 +52,14 @@ GROUPS = [
     ]),
     # ゲーム中の演出として画面に重ねるもの
     ("Effect", PP, [
-        "PP_DamageVignette", "PP_ScanLine", "PP_SpeedLine",
+        "BinocularView/M_BinocularView", "PP_DamageVignette", "PP_ScanLine", "PP_SpeedLine",
     ]),
     # 画面の切り替え。どれも時間でループするか、進行度の既定値が途中の 0.5 になっている
     ("Transition", PP, [
         "PP_Burn_Transition_V2", "M_Half_Tone_Transition", "PP_Half_Tone", "PP_Hex_Fade",
         "PP_Hex_Transition_V2",
         "PP_Hypnosis_Transition", "PP_PageCurl", "PP_Rect_Transition",
+        "ShojiSlide/M_ShojiSlide",
         "PP_SliceTransition", "PP_Slice_Transition", "M_PP_SpiralWipe", "PP_Transition",
         "PP_Transition_Ripple", "PP_Transition_Warp_V2", "PP_Transtion_Flip_V2",
         "PP_Triangle_Transition_V2", "PP_VortexDrainTransition",
