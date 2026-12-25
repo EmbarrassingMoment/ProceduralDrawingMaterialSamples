@@ -75,6 +75,7 @@ M_4PointStar2,Surface
 M_5PointStar_V2,Surface
 M_5pointStar,Surface
 M_7Seg,Surface
+M_BinocularView,PostProcess
 M_BreakGlassTransition,PostProcess
 M_Burn_Transition,Surface
 M_Caustic,Surface
@@ -131,6 +132,7 @@ M_Loading_Icon_UI,UI
 M_Loading_Icon_V2,Surface
 M_Loading_Icon_V3,UI
 M_Loading_Icon_V4,UI
+M_Mitsudomoe,UI
 M_OutLine_V2,Surface
 M_Outline,Surface
 M_PP_SpiralWipe,PostProcess
@@ -165,6 +167,7 @@ M_RoundedRectangle,Surface
 M_Sci-fi_Circle,Surface
 M_Sci-fi_Ring,Surface
 M_Sci-fi_Tunnel,Surface
+M_ShojiSlide,PostProcess
 M_Simple_Wave,Surface
 M_Sine_Wave,Surface
 M_SnowFlake,Surface
@@ -178,6 +181,7 @@ M_Star_Trail,Surface
 M_Star_V2,Surface
 M_Swirl_Transition,Surface
 M_SwordSlash,PostProcess
+M_SynthwaveXmas,UI
 M_Transition_Distortion,Surface
 M_Transition_Ripple,Surface
 M_Transition_Square,Surface
