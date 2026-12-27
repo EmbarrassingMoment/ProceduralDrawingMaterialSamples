@@ -12,7 +12,6 @@
     import showcase_builder as sb
     sb.run("/Game/Levels/Showcase_Xxx", ROWS, "Showcase_Xxx", "Showcase_Xxx.png")
 """
-import json
 import os
 import time
 
@@ -407,13 +406,12 @@ def build_booths(level_path, groups, outliner_folder, layout, tag="Showcase"):
 
 # ------------------------------------------------------------------ UI ウィジェット
 # UI ドメインのマテリアルはメッシュに貼れないので、ウィジェットに並べて画面に重ねて見せる。
-# ウィジェットの中身は UE 5.8 の UMGToolSet (AllToolsets プラグインに含まれる) で組む。
-# UMGToolSet の関数は Python に直接は出ていないので、ToolsetRegistry に JSON で渡して呼ぶ。
+# ウィジェットの中身は UE 5.9 の WidgetBlueprintEditorSubsystem で組む。
+# 5.8 で使っていた UMGToolSet プラグインは 5.9 で無くなり、同じ機能がこのサブシステムに移った。
 # レベルブループリントは Python から作れないため、BeginPlay でウィジェットを画面に出すだけの
 # アクター (BP_WidgetShowcase) を空のレベルに置く。
 WIDGET_FOLDER = "/Game/Widgets"
 WIDGET_ACTOR_BP = WIDGET_FOLDER + "/BP_WidgetShowcase"
-UMG_TOOLSET = "UMGToolSet.UMGToolSet"
 
 bel = unreal.BlueprintEditorLibrary
 
@@ -441,31 +439,16 @@ class WidgetLayout(object):
         self.heading_color = heading_color    # 3D の Showcase の見出しと同じオレンジ (sRGB 255, 140, 0)
 
 
-def _umg(tool, **args):
-    """UMGToolSet のツールを呼んで returnValue を返す。"""
-    result = unreal.ToolsetRegistry.execute_tool(UMG_TOOLSET, tool, json.dumps(args))
-    if not result.is_complete or result.error:
-        raise RuntimeError("UMGToolSet.%s failed: %s" % (tool, result.error))
-    return json.loads(result.value).get("returnValue")
-
-
-def _ref(obj):
-    return {"refPath": obj.get_path_name()}
-
-
-def _deref(ref):
-    """{"refPath": ...} をオブジェクトに戻す。null は文字列 "None" で返ってくる。"""
-    return unreal.find_object(None, ref["refPath"]) if isinstance(ref, dict) else None
+def _umg():
+    return unreal.get_editor_subsystem(unreal.WidgetBlueprintEditorSubsystem)
 
 
 def _add_widget(wbp, widget_class, name, parent=None):
     """ウィジェットを parent の末尾に足し、(ウィジェット, スロット) を返す。parent 無しはルートになる。"""
-    args = dict(widgetBlueprint=_ref(wbp), widgetClass=_ref(widget_class.static_class()),
-                widgetDisplayName=name)
-    if parent is not None:
-        args["parentWidget"] = _ref(parent)
-    info = _umg("AddWidget", **args)
-    return _deref(info["widget"]), _deref(info["slot"])
+    info = _umg().create_and_add_widget(wbp, widget_class, name, parent)
+    if info is None or info.widget is None:
+        raise RuntimeError("could not add widget " + name)
+    return info.widget, info.slot
 
 
 def _linear(rgb):
@@ -488,18 +471,19 @@ def _open_widget_blueprint(widget_path, log):
     """ウィジェットを開く。既存なら削除せず、中身のウィジェットだけ消して作り直す。"""
     if eal.does_asset_exist(widget_path):
         wbp = unreal.load_asset(widget_path)
-        tree = _umg("GetWidgets", widgetBlueprint=_ref(wbp))
-        roots = [w for w in tree["widgets"]
-                 if not isinstance(w["parent"], dict) and not isinstance(w["namedSlotHost"], dict)]
+        roots = [w.widget for w in _umg().get_widgets(wbp).widgets
+                 if w.parent is None and w.named_slot_host is None]
         for w in roots:
-            _umg("RemoveWidget", widgetBlueprint=_ref(wbp), widget=w["widget"])
+            if not _umg().remove_widget(wbp, w):
+                raise RuntimeError("could not remove widget " + w.get_name())
         log("reusing existing widget, removed %d root widgets" % len(roots))
         return wbp
     folder, name = widget_path.rsplit("/", 1)
-    _umg("CreateWidgetBlueprint", folderPath=folder, assetName=name,
-         parentClass=_ref(unreal.UserWidget.static_class()))
+    wbp = _umg().create_widget_blueprint(folder, name, unreal.UserWidget)
+    if wbp is None:
+        raise RuntimeError("could not create widget " + widget_path)
     log("created widget " + widget_path)
-    return unreal.load_asset(widget_path)
+    return wbp
 
 
 def build_widget(widget_path, groups, layout, log):
@@ -566,7 +550,7 @@ def build_widget(widget_path, groups, layout, log):
             n_in_group += 1
             placed += 1
 
-    if not _umg("CompileWidgetBlueprint", widgetBlueprint=_ref(wbp)):
+    if not _umg().compile_widget_blueprint(wbp):
         raise RuntimeError("widget compile failed: " + widget_path)
     if not eal.save_loaded_asset(wbp, False):
         raise RuntimeError("widget save failed: " + widget_path)

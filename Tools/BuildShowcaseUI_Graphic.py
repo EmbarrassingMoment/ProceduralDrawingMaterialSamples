@@ -16,7 +16,7 @@ BP_WidgetShowcase を 1 つ置くだけ。
       -EnablePlugins=PythonScriptPlugin -ExecCmds="py <repo>/Tools/BuildShowcaseUI_Graphic.py"
       -unattended -nosplash
 
-ウィジェットは UE 5.8 の UMGToolSet で組むので、AllToolsets プラグイン (.uproject で有効) が要る。
+ウィジェットは WidgetBlueprintEditorSubsystem で組むので、UE 5.9 以降が要る。
 
 環境変数 SHOWCASE_SCREENSHOT=1 を付けると、生成後に PIE で再生してウィジェットごと撮り、
 エディタを終了する (検証用)。

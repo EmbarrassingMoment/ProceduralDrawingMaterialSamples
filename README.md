@@ -161,8 +161,8 @@ The Material Functions are building blocks that you can call from your own mater
 
 ## Requirements
 
-* Unreal Engine 5.8 or later
-    * The assets are saved with 5.8 and cannot be opened in earlier versions.
+* Unreal Engine 5.9 or later to open this project
+    * The assets are still saved with 5.8, so you can also copy the `Content` folder into a 5.8 project. They cannot be opened in earlier versions.
 
 ## How to Use
 
